@@ -121,3 +121,10 @@ ImportError: `pypdf` package not found, please install it with `pip install pypd
 2026-04-13 18:16:33,568 - agent - INFO - middleware.py:40 - [tool monitor]工具rag_summarize调用成功
 2026-04-13 18:16:35,013 - agent - INFO - middleware.py:74 - [log_before_model]即将调用模型，带有11条消息。
 2026-04-13 18:16:35,014 - agent - DEBUG - middleware.py:77 - [log_before_model]ToolMessage | 小户型复合地板使用扫地机器人时，应定期清理机器人滚刷和边刷，避免毛发缠绕；及时清空尘盒，防止灰尘堆积影响吸力；每周用干布擦拭机身传感器，确保导航精准；避免在潮湿地面运行，以防地板受潮变形；建议选择带智能避障和防跌落功能的机型，减少对地板和家具的碰撞损伤。
+2026-04-13 20:51:06,851 - agent - INFO - middleware.py:74 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-13 20:51:06,859 - agent - DEBUG - middleware.py:77 - [log_before_model]HumanMessage | 我在深圳，今天天气适合用扫地机器人吗？
+2026-04-13 20:51:14,610 - agent - INFO - middleware.py:34 - [tool monitor]执行工具：get_weather
+2026-04-13 20:51:14,611 - agent - INFO - middleware.py:35 - [tool monitor]传入参数：{'city': '深圳'}
+2026-04-13 20:51:14,615 - agent - INFO - middleware.py:40 - [tool monitor]工具get_weather调用成功
+2026-04-13 20:51:15,165 - agent - INFO - middleware.py:74 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-13 20:51:15,166 - agent - DEBUG - middleware.py:77 - [log_before_model]ToolMessage | 城市深圳天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
